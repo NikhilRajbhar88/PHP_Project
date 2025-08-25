@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+
+/* Header */
+header {
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ccc;
+}
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.logo-details {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  flex: 1;
+}
+header img {
+  height: 80px;
+  margin-right: 20px;
+}
+.college-details h1 {
+  margin: 0;
+  color: #1a237e;
+  font-size: 24px;
+}
+
+/* Notification bar */
+.notification-bar {
+  background: orange;
+  color: black;
+  font-weight: bold;
+  overflow: hidden;
+  white-space: nowrap;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+}
+.notification-bar span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: moveText 10s linear infinite;
+}
+@keyframes moveText {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  background: white;
+  border-bottom: 1px solid #ccc;
+  flex-wrap: wrap;
+}
+nav a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+  padding: 10px;
+}
+nav a:hover {
+  background: #f0f0f0;
+  border-radius: 5px;
+}
+
+/* Form styles */
+form {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+form input, form button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+form button:hover {
+  background: #0056b3;
+}
+
+/* Table */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: #fff;
+}
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+table th {
+  background: #007bff;
+  color: white;
+}
+
